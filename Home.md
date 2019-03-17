@@ -1,0 +1,1 @@
+```curl https://raw.githubusercontent.com/GridSpace/grid-bot/master/setup.sh | bash```
